@@ -1,0 +1,78 @@
+# Detección automática de texto/binario y normalización de finales de línea
+* text=auto
+
+# ── Código y configuración (LF) ────────────────────────────────
+*.ts       text eol=lf
+*.tsx      text eol=lf
+*.js       text eol=lf
+*.mjs      text eol=lf
+*.cjs      text eol=lf
+*.json     text eol=lf
+*.css      text eol=lf
+*.scss     text eol=lf
+*.html     text eol=lf
+*.htm      text eol=lf
+*.config   text eol=lf
+
+# ── Documentación y texto plano (LF) ───────────────────────────
+*.md       text eol=lf
+*.mdx      text eol=lf
+*.txt      text eol=lf
+*.asc      text eol=lf
+*.markdown text eol=lf
+LICENSE    text eol=lf
+*.gitignore    text eol=lf
+.gitignore     text eol=lf
+.gitattributes text eol=lf
+*.htaccess text eol=lf
+_headers   text eol=lf
+
+# ── SVG y XML (texto con estructura XML, LF) ───────────────────
+*.svg      text eol=lf
+*.xml      text eol=lf
+
+# ── Caché de TypeScript (texto, sin normalizar) ───────────────
+*.tsbuildinfo text
+
+# ── Imágenes (binario) ─────────────────────────────────────────
+*.png      binary
+*.jpg      binary
+*.jpeg     binary
+*.webp     binary
+*.gif      binary
+*.bmp      binary
+*.ico      binary
+*.avif     binary
+*.heic     binary
+*.tiff     binary
+
+# ── Fuentes (binario) ──────────────────────────────────────────
+*.woff     binary
+*.woff2    binary
+*.ttf      binary
+*.otf      binary
+*.eot      binary
+
+# ── Vídeo y audio (binario) ────────────────────────────────────
+*.mp4      binary
+*.webm     binary
+*.mov      binary
+*.m4v      binary
+*.mp3      binary
+*.wav      binary
+*.ogg      binary
+
+# ── Otros binarios y archivos empaquetados ─────────────────────
+*.pdf      binary
+*.zip      binary
+*.gz       binary
+*.tar      binary
+*.7z       binary
+*.rar      binary
+*.db       binary
+*.sqlite   binary
+
+# ── Directorios generados (nunca diffs si se llegaran a incluir) ─
+/node_modules/** linguist-generated
+/.next/**        linguist-generated
+/out/**          linguist-generated

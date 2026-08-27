@@ -1,0 +1,123 @@
+/* InfoPage.module.css */
+
+.page {
+  position: relative;
+  min-height: 100vh;
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+}
+.pageContainer {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* El contenedor de contenido debe expandirse para ocupar el espacio disponible */
+  .contentContainer {
+    flex: 1;
+  }
+  
+  .firma {
+  display: flex;
+  justify-content: center; /* eje horizontal */
+  align-items: center;     /* eje vertical */
+}
+  .firma img {
+  filter: none;
+}
+
+:root[data-theme="dark"] .firma img {
+  filter: invert(1);
+}
+
+  /* Personalización de títulos (h1) */
+  .h1 {
+    font-weight: 600;
+    font-size: 6vw;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  
+  /* Personalización de subtítulos (h2) */
+  .h2{
+    font-weight: 600;
+    font-size: clamp(20px, 8vw, 24px);
+    margin-bottom: 5vw;
+    margin-top: 5vw;
+    text-align: center;
+  }
+  
+  .bioText {
+    padding-right: 15vw;
+    padding-left: 15vw;
+    text-align: justify;
+  }
+  
+  /* Contenedor de enlaces */
+  .card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    align-items: flex-start;
+    margin-top: 20px;
+  }
+  
+  /* Estilos para las tarjetas de enlaces */
+  .card {
+  background-color: var(--bg);       
+  border: 1px solid var(--border);   
+  border-radius: 10px;
+  box-shadow: 0 4px 8px var(--border); 
+  padding: 20px;
+  width: 100%;
+  max-width: 300px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-decoration: none;
+  color: var(--text);                
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px var(--border);
+}
+
+.card h3 {
+  margin-top: 0;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.card p {
+  margin: 10px 0;
+  color: var(--text);
+  margin: 0;
+  padding: 0;              /* 🔹 anula el padding global */
+  text-align: left;        /* 🔹 evita el justify en cajas estrechas */
+  font-size: 0.95rem;;
+}
+
+  
+
+  .timeline {
+  list-style: none;      /* quita viñetas */
+  padding: 0;
+  margin: 0;
+  padding-right: 15vw;
+  padding-left: 15vw;
+  text-align: center;
+}
+
+.timeline li {
+  margin: 1em 0;
+  font-style: italic;    /* cursiva para el texto */
+}
+
+.timeline li strong {
+  font-style: normal;    /* la fecha en normal */
+  font-weight: bold;
+}

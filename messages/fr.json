@@ -1,0 +1,926 @@
+{
+  "Layout": {
+    "title": "Xscriptor — Óscar Preciado · Développeur et écrivain professionnel",
+    "titleTemplate": "%s | Xscriptor",
+    "description": "Site officiel de Xscriptor (Óscar Preciado). Développement web, littérature, poésie et art. Connectez-vous avec votre nature créative et transformez votre environnement.",
+    "keywords": [
+      "développement web",
+      "littérature",
+      "poésie",
+      "écriture créative",
+      "citations",
+      "textes",
+      "photographie artistique",
+      "arts visuels",
+      "philosophie littéraire",
+      "blog de pensée créative",
+      "Xscriptor",
+      "Óscar Preciado",
+      "écrivain professionnel",
+      "développeur"
+    ],
+    "ogTitle": "Xscriptor — Óscar Preciado · Développement, littérature et art",
+    "ogDescription": "Développement web, littérature, poésie et art par Óscar Preciado. Connectez-vous avec votre nature créative.",
+    "ogImageAlt": "Xscriptor — Développement, Littérature et Art",
+    "twitterTitle": "Xscriptor — Óscar Preciado · Développement, littérature et art",
+    "twitterDescription": "Développement web, littérature, poésie et art par Óscar Preciado. Connectez-vous avec votre nature créative."
+  },
+  "Navbar": {
+    "home": "Accueil",
+    "blog": "Blog",
+    "obras": "Œuvres",
+    "literatura": "Littérature",
+    "contacto": "Contact",
+    "info": "Info",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "dark": "Sombre",
+    "light": "Clair",
+    "ariaNav": "Navigation principale",
+    "ariaMobileNav": "Menu de navigation",
+    "switchTheme": "Passer au thème {theme}",
+    "goTo": "Aller à {title}"
+  },
+  "Footer": {
+    "copyright": "Xscriptor",
+    "terms": "Conditions générales",
+    "contact": "Contact",
+    "policies": "Politiques",
+    "ariaLabel": "Pied de page"
+  },
+  "HomePage": {
+    "metadataTitle": "Accueil — Xscriptor",
+    "metadataDescription": "Site officiel de Xscriptor — Littérature, poésie et art par Óscar Preciado",
+    "newsletterTitle": "Abonnez-vous pour recevoir du contenu littéraire exclusif",
+    "newsletterPlaceholder": "votre@email.com",
+    "newsletterButton": "S'abonner",
+    "newsletterTerms": "J'accepte",
+    "newsletterTermsLink": "conditions",
+    "newsletterSuccess": "Bienvenue",
+    "newsletterError": "Une erreur est survenue. Veuillez réessayer.",
+    "newsletterTermsError": "Vous devez accepter les conditions générales pour vous abonrer..."
+  },
+  "BlogPage": {
+    "metadataTitle": "Blog — Xscriptor",
+    "metadataDescription": "Articles sur la littérature, la poésie, l'art et la pensée créative par Óscar Preciado",
+    "title": "Blog",
+    "back": "Retour au Blog",
+    "notFound": "Article non trouvé",
+    "by": "Par {author}",
+    "readingTime": "{minutes} min de lecture",
+    "readingTimeCard": "{minutes} min de lecture",
+    "empty": "Aucun article publié pour le moment.",
+    "search": "Rechercher des articles..."
+  },
+  "ObrasPage": {
+    "metadataTitle": "Collections - Xscriptor",
+    "metadataDescription": "Découvrez les collections littéraires et artistiques de Xscriptor",
+    "title": "Œuvres",
+    "literatura": "Littérature",
+    "arte": "Art",
+    "arteDescription": "Un espace dédié exclusivement à l'extension de l'art dans différents domaines.",
+    "grafoTitle": "Graphe",
+    "grafoDesc": "Chaque poème est un sommet; chaque écho entre eux, une arête. Le graphe autoconfessionnel dessine la carte d'une conscience qui se replie sur elle-même."
+  },
+  "LiteraturaPage": {
+    "title": "Littérature",
+    "relatedResources": "Autres ressources connexes",
+    "xliterato": "@Xliterato",
+    "xliteratoDesc": "page de vulgarisation littéraire.",
+    "blog": "Blog",
+    "blogDesc": "développements littéraires parallèles.",
+    "xscriptorde": "@Xscriptorde",
+    "xscriptordeDesc": "Contenu littéraire en allemand.",
+    "dev.xscriptor": "@dev.xscriptor",
+    "dev.xscriptorDesc": "Développement de projets technologiques et littéraires.",
+    "dev": "dev",
+    "devDesc": "Page portfolio pour les développements technologiques et littéraires."
+  },
+  "Books": {
+    "boulevard": "Boulevard",
+    "asintota": "Asymptote",
+    "colaterales": "Collatérales",
+    "primavera": "Printemps dans le désert",
+    "amapolas": "La danse des coquelicots",
+    "cielos": "Ciels de goudron",
+    "boulevardDesc": "Un voyage introspectif à travers la mélancolie, les souvenirs doux-amers et la matérialisation la plus profonde du sentiment de perte.",
+    "asintotaDesc": "L'expression poétique de ces traçabilités qui s'approchent de la matérialisation sans jamais parvenir à définir une trajectoire commune.",
+    "colateralesDesc": "Une exploration du transit des sentiments liés à l'amour et de leur expérience la plus organique à travers la profondeur d'une symbiose avec le langage scientifique.",
+    "primaveraDesc": "Comme un besoin de laisser écrite une soif qui s'étanche lentement, non seulement dans la violence du vide existentiel que tout individu peut ressentir, mais aussi dans le lieu et le temps.",
+    "amapolasDesc": "Une chorégraphie délicate de fragilité, de désir et de douleur, où le mouvement subtil d'un magnétisme humain évoque la résilience de la vie face à l'arrivée imminente de son propre hiver.",
+    "cielosDesc": "C'est le résultat d'une conjonction d'écrits qui capturent la substance de l'urgence, de la nostalgie et de la transformation. La métaphore du ciel sombre et de la rose fanée en couverture parle du deuil, du renoncement et de la quête de transcendance parmi les ruines.",
+    "colateralesDetail1": "Un recueil de poésie auto-confessionnel qui cherche à rassembler, avec un langage proche et scientifique imprégné de symbolique, la séquence d'une expérience définie comme le chemin de tomber amoureux.",
+    "colateralesDetail2": "Il est subdivisé intérieurement en segments qui cherchent à définir cette traçabilité entre le toucher et l'incertitude.",
+    "primaveraDetail1": "Le fruit tangible de la traversée de l'océan pour faire face à une seconde chance",
+    "primaveraDetail2": "Une expérience aussi rare et profondément enrichissante qu'un printemps dans le désert.",
+    "cielosDetail1": "Un recueil de poésie qui explore les contours de l'introspection à travers les expériences.",
+    "cielosDetail2": "Ce livre est idéal pour ceux qui cherchent un reflet de leurs perspectives intérieures à travers l'expression des autres.",
+    "signedCopy": "Vous voulez un exemplaire dédicacé ? Contactez-moi",
+    "buyAmazon": "Acheter sur Amazon",
+    "price": "15,00 €",
+    "labelIsbn": "ISBN :",
+    "labelIsbn10": "ISBN-10 :",
+    "labelAsin": "ASIN :",
+    "labelEan": "EAN :",
+    "labelEditorial": "Éditeur :",
+    "labelFormato": "Format :",
+    "labelPais": "Pays :",
+    "labelIdioma": "Langue :",
+    "labelDimensiones": "Dimensions :",
+    "labelPeso": "Poids :",
+    "labelPaginas": "Pages :",
+    "valueTapaBlanda": "Broché",
+    "valueEspana": "France",
+    "valueCastellano": "Français",
+    "colateralesIsbn": "978-8419871411",
+    "colateralesIsbn10": "8419871419",
+    "colateralesEditorial": "Loto Azul",
+    "colateralesDimensiones": "14 x 0.7 x 21 cm",
+    "colateralesPeso": "200 grams",
+    "colateralesPaginas": "126",
+    "primaveraIsbn": "979-8355749958",
+    "primaveraAsin": "B0BGNCJYPM",
+    "primaveraEditorial": "Autopublicado",
+    "primaveraDimensiones": "6 x 0.28 x 9 inches",
+    "primaveraPeso": "150 grams",
+    "primaveraPaginas": "122",
+    "cielosIsbn": "978-84-11455-58-9",
+    "cielosEan": "9788411455589",
+    "cielosEditorial": "Círculo rojo",
+    "cielosDimensiones": "15 x 1.17 x 21cm",
+    "cielosPeso": "300 grams",
+    "cielosPaginas": "184",
+    "asintotaComingSoon": "Les trois versions d'Asymptote, un recueil de poésie écrit à travers un parcours personnel, seront éventuellement disponibles."
+  },
+  "ContactPage": {
+    "metadataTitle": "Contact — Xscriptor",
+    "metadataDescription": "Entrez en contact avec Xscriptor — Réseaux sociaux, email et formulaire de contact",
+    "title": "Laissez-moi un message",
+    "pgpTitle": "Clé publique PGP",
+    "copyKey": "Copier la clé",
+    "copiedKey": "Copiée ✓",
+    "scanToVerify": "Scannez pour vérifier",
+    "loading": "Chargement…",
+    "findMe": "Retrouvez-moi sur les réseaux sociaux",
+    "telegram": "Telegram",
+    "instagram": "Instagram",
+    "whatsapp": "WhatsApp",
+    "email": "Email"
+  },
+  "ContactForm": {
+    "honeypot": "Merci.",
+    "subject": "Contact depuis xscriptor.com",
+    "validationError": "Remplissez le nom, l'email et le message.",
+    "openingMail": "Ouverture de votre application de messagerie...",
+    "honeypotLabel": "Votre site web",
+    "nameLabel": "Nom",
+    "namePlaceholder": "Votre nom",
+    "emailLabel": "Email",
+    "emailPlaceholder": "votre@email.com",
+    "subjectLabel": "Sujet",
+    "subjectPlaceholder": "Sujet du message",
+    "messageLabel": "Message",
+    "messagePlaceholder": "Dites-moi ce dont vous avez besoin...",
+    "send": "Envoyer"
+  },
+  "Newsletter": {
+    "title": "Recevez de la poésie et des réflexions",
+    "placeholder": "votre@email.com",
+    "button": "S'abonner",
+    "termsText": "J'accepte",
+    "termsLinkText": "conditions",
+    "success": "Bienvenue",
+    "error": "Une erreur est survenue. Veuillez réessayer.",
+    "errorSubscribe": "Erreur lors de l'inscription. Veuillez réessayer.",
+    "termsError": "Vous devez accepter les conditions générales pour vous abonner...",
+    "sending": "Envoi en cours..."
+  },
+  "BookReader": {
+    "coverAlt": "Couverture du livre",
+    "prev": "Précédent",
+    "next": "Suivant",
+    "pageOf": "Page {current} sur {total}",
+    "index": "Index"
+  },
+  "InfoPage": {
+    "metadataTitle": "Info - Xscriptor",
+    "metadataDescription": "À propos de Xscriptor (Óscar Preciado) — Bio, carrière, presse et liens",
+    "bio": "Biographie",
+    "bioText1": "Óscar Preciado (Cali, Colombie) signe son œuvre sous le nom de Xscriptor, une signature où convergent poésie, paroles de chansons, peinture numérique et développement de logiciels. Son écriture, redevable au réalisme magique de Gabriel García Márquez, naît du vécu plus que de la fiction : une voix auto-confessionnelle qui transforme l'expérience en matière littéraire et cherche à ce que le lecteur s'y reconnaisse. Il fait ses débuts en 2022 avec Cielos de alquitrán, anthologie poétique publiée par Editorial Círculo Rojo et décrite par Europa Press comme un ensemble de textes à l'odeur de nostalgie, suivie de Primavera en el desierto (2022) et Colaterales (2024). Comme développeur, il entretient en parallèle un écosystème open source — bibliothèques de composants web pour React et Next.js, utilitaires de terminal en Rust, configurations pour systèmes et éditeurs, cryptographie post-quantique — dans lequel la précision du code et la sensibilité du mot poursuivent un même but.",
+    "pressTitle": "Presse et liens :",
+    "pressCards": [
+      {
+        "title": "Interview sur Elescritor.es",
+        "description": "Nous avons parlé avec l'écrivain Óscar Preciado, auteur de Ciels de goudron.",
+        "href": "https://elescritor.es/entrevista/charlamos-con-el-escritor-oscar-preciado-autor-de-cielos-de-alquitran/"
+      },
+      {
+        "title": "Bio Círculo Rojo",
+        "description": "Artiste aux multiples facettes, ces dernières années dédié au domaine littéraire et à la peinture.",
+        "href": "https://editorialcirculorojo.com/autores/oscar-preciado/"
+      },
+      {
+        "title": "EuropaPress",
+        "description": "Les mots connectent même dans des contextes éloignés, convergeant vers la même conclusion...",
+        "href": "https://www.europapress.es/andalucia/almeria-00350/noticia-autor-colombiano-oscar-preciado-publica-cielos-alquitran-conjunto-textos-aroma-nostalgia-20230201105437.html"
+      },
+      {
+        "title": "Palabra que dormia",
+        "description": "Connaître la morphologie de l'indéterminé...",
+        "href": "https://www.palabraquedormia.com/post/conocer-la-morfolog%C3%ADa-de-lo-indeterminado-y-tres-poemas-de-%C3%B3scar-preciado"
+      },
+      {
+        "title": "Autores-revista",
+        "description": "Collatérales...",
+        "href": "https://autores-revista.com/oscar-preciado-colaterales/"
+      }
+    ],
+    "timeline": "Carrière",
+    "timelineEntries": [
+      {
+        "date": "August 2022",
+        "event": "Publication de Ciels de goudron."
+      },
+      {
+        "date": "October 2022",
+        "event": "Publication de Printemps dans le désert."
+      },
+      {
+        "date": "Sep 15, 2023",
+        "event": "Publication de Collatérales."
+      },
+      {
+        "date": "Dec 2024 - 2025",
+        "event": "Participation à la publication de Poèmes à la dérive, présenté à la Foire du livre de Buenos Aires."
+      },
+      {
+        "date": "2025",
+        "event": "Création du blog littéraire Critiques, Perspectives, Publications."
+      },
+      {
+        "date": "September 2025",
+        "event": "Traduction et publication d'Asymptote."
+      },
+      {
+        "date": "2026",
+        "event": "Publication de La danza de las amapolas. Traduction en anglais et en allemand de Boulevard, Printemps dans le désert, Collatérales et Ciels de goudron."
+      },
+      {
+        "date": "Present",
+        "event": "Administration et développement de documents et bibliothèques en Science, Technologie et Littérature (Xscriptor, dev.xscriptor, Xliterato)."
+      }
+    ],
+    "signature": "Signature"
+  },
+  "LinksPage": {
+    "metadataTitle": "Links — Xscriptor",
+    "metadataDescription": "Liens importants de Xscriptor — Réseaux, projets et contact",
+    "title": "Liens",
+    "website": "Site web",
+    "dev": "Développement",
+    "art": "Art",
+    "artInstagram": "Art — Instagram",
+    "devInstagram": "Développement — Instagram",
+    "xliterato": "@Xliterato — vulgarisation littéraire",
+    "xscriptorde": "@Xscriptorde — contenu en allemand",
+    "telegram": "Telegram",
+    "instagram": "Instagram",
+    "facebook": "Facebook",
+    "whatsapp": "WhatsApp",
+    "github": "GitHub",
+    "email": "Email"
+  },
+  "TermsPage": {
+    "metadataTitle": "Conditions générales - Xscriptor",
+    "metadataDescription": "Conditions générales d'utilisation du site web xscriptor.com",
+    "title": "Conditions générales et politique de cookies",
+    "section1Title": "1. Conditions générales d'utilisation",
+    "section1Text": "En accédant et en utilisant ce site web, vous acceptez de vous conformer à ces conditions générales d'utilisation. Si vous n'acceptez pas une partie de ces conditions, nous vous recommandons de ne pas utiliser le site. Le contenu de ce site web est fourni à titre d'information générale et d'usage personnel uniquement. Il est susceptible d'être modifié sans préavis. L'utilisation de toute information ou matériel sur ce site web est entièrement à vos propres risques, et nous déclinons toute responsabilité. Il n'est pas permis d'utiliser ce site web à des fins illégales ou interdites. Les liens vers d'autres sites web sont fournis pour votre commodité uniquement et n'impliquent pas l'approbation du contenu de ces sites.",
+    "section2Title": "2. Politique de confidentialité",
+    "section2Text": "Votre vie privée est importante pour nous. Cette politique décrit comment nous collectons, utilisons et protégeons vos informations personnelles. Nous collectons les informations que vous fournissez volontairement lors de votre inscription à nos services, telles que votre nom et votre adresse email. Nous utilisons ces informations pour améliorer nos services et communiquer avec vous. Nous ne partageons pas vos informations personnelles avec des tiers, sauf lorsque cela est nécessaire pour se conformer à la loi. Nous mettons en œuvre des mesures de sécurité pour protéger vos informations contre tout accès non autorisé. Vous vous réservez le droit d'accéder, de corriger ou de supprimer vos données personnelles à tout moment en nous contactant.",
+    "section3Title": "3. Politique de cookies",
+    "section3Text": "Ce site web utilise des cookies pour améliorer votre expérience de navigation. Les cookies sont de petits fichiers texte qui sont stockés sur votre appareil. Nous utilisons des cookies essentiels pour le fonctionnement de base du site et des cookies analytiques pour comprendre comment les visiteurs interagissent avec le site. Vous pouvez contrôler et gérer les cookies via les paramètres de votre navigateur. En continuant à utiliser ce site web, vous acceptez l'utilisation de cookies conformément à cette politique. Si vous souhaitez obtenir plus d'informations sur la gestion des cookies, veuillez consulter l'aide de votre navigateur."
+  },
+  "HomePhrases": {
+    "phrase1": [
+      {
+        "text": "L'éternel",
+        "type": "underline",
+        "breakAfter": true
+      },
+      {
+        "text": "se fane",
+        "type": "blur2"
+      },
+      {
+        "text": "et l'éphémère",
+        "type": "button",
+        "breakAfter": true
+      },
+      {
+        "text": "marque nos souvenirs.",
+        "type": "blur1"
+      }
+    ],
+    "phrase2": [
+      {
+        "text": "Les mots",
+        "type": "underline",
+        "bold": true
+      },
+      {
+        "text": "sont l'écho de",
+        "type": "normal"
+      },
+      {
+        "text": "nos pensées,",
+        "type": "blur1",
+        "italic": true,
+        "breakAfter": true
+      },
+      {
+        "text": "et chaque phrase",
+        "type": "normal"
+      },
+      {
+        "text": "écrite",
+        "type": "button",
+        "bold": true
+      },
+      {
+        "text": "est un trait",
+        "type": "normal"
+      },
+      {
+        "text": "sur la toile",
+        "type": "blur2",
+        "italic": true
+      },
+      {
+        "text": "de nos âmes.",
+        "type": "blur2",
+        "breakAfter": true
+      },
+      {
+        "text": "",
+        "type": "normal",
+        "breakAfter": true
+      },
+      {
+        "text": "Les peintures",
+        "type": "underline",
+        "bold": true
+      },
+      {
+        "text": "sont les silences",
+        "type": "normal"
+      },
+      {
+        "text": "pleins de couleur,",
+        "type": "blur1",
+        "italic": true,
+        "breakAfter": true
+      },
+      {
+        "text": "où le cœur",
+        "type": "normal"
+      },
+      {
+        "text": "exprime",
+        "type": "button",
+        "bold": true
+      },
+      {
+        "text": "ce que les mots",
+        "type": "normal"
+      },
+      {
+        "text": "ne peuvent expliquer.",
+        "type": "blur2",
+        "italic": true
+      }
+    ],
+    "phrase3": [
+      {
+        "text": "Tout passe",
+        "type": "underline",
+        "bold": true
+      },
+      {
+        "text": "et, indépendamment de la",
+        "type": "normal"
+      },
+      {
+        "text": "dérivation de l'ordre",
+        "type": "normal",
+        "italic": true
+      },
+      {
+        "text": "qui se présente,",
+        "type": "normal",
+        "breakAfter": true
+      },
+      {
+        "text": "tout est",
+        "type": "normal"
+      },
+      {
+        "text": "prédisposé",
+        "type": "button",
+        "bold": true
+      },
+      {
+        "text": "à partir d'un",
+        "type": "normal"
+      },
+      {
+        "text": "modèle initial",
+        "type": "blur1",
+        "bold": true
+      },
+      {
+        "text": "dans lequel ils se produisent,",
+        "type": "blur1",
+        "italic": true,
+        "breakAfter": true
+      },
+      {
+        "text": "même,",
+        "type": "normal"
+      },
+      {
+        "text": "sans aucune considération",
+        "type": "blur2"
+      },
+      {
+        "text": "des coordonnées.",
+        "type": "blur2",
+        "bold": true
+      }
+    ],
+    "phrase4": [
+      {
+        "text": "Comprendre le temps",
+        "type": "underline",
+        "bold": true,
+        "breakAfter": true
+      },
+      {
+        "text": "Comme un",
+        "type": "normal"
+      },
+      {
+        "text": "insoutenable déjà-vu",
+        "type": "normal",
+        "italic": true,
+        "bold": true
+      },
+      {
+        "text": "duquel on ne peut",
+        "type": "normal",
+        "breakAfter": true
+      },
+      {
+        "text": "se découpler",
+        "type": "button",
+        "bold": true
+      },
+      {
+        "text": "pas même un instant",
+        "type": "blur1",
+        "italic": true,
+        "breakAfter": true
+      },
+      {
+        "text": "ses",
+        "type": "normal"
+      },
+      {
+        "text": "misères",
+        "type": "blur2",
+        "bold": true
+      },
+      {
+        "text": "et ses",
+        "type": "normal"
+      },
+      {
+        "text": "grandeurs.",
+        "type": "blur2",
+        "italic": true,
+        "bold": true
+      }
+    ],
+    "phrase5": [
+      {
+        "text": "Coup de grâce",
+        "type": "underline",
+        "bold": true,
+        "breakAfter": true
+      },
+      {
+        "text": "Tu es ma",
+        "type": "normal"
+      },
+      {
+        "text": "roulette russe,",
+        "type": "normal",
+        "italic": true,
+        "bold": true,
+        "breakAfter": true
+      },
+      {
+        "text": "le pistolet",
+        "type": "button",
+        "bold": true
+      },
+      {
+        "text": "qui me ferait sauter la cervelle...",
+        "type": "blur1",
+        "italic": true,
+        "breakAfter": true
+      },
+      {
+        "text": "ou la balle",
+        "type": "blur2",
+        "bold": true
+      },
+      {
+        "text": "qui rachèterait mon existence.",
+        "type": "blur2",
+        "italic": true
+      }
+    ],
+    "phrase6": [
+      {
+        "text": "Je me suis vu dans leur regard,",
+        "type": "underline",
+        "bold": true,
+        "breakAfter": true
+      },
+      {
+        "text": "il était difficile de partir,",
+        "type": "normal"
+      },
+      {
+        "text": "plus que ce qu'aucun",
+        "type": "normal",
+        "italic": true
+      },
+      {
+        "text": "être humain peut planifier.",
+        "type": "blur1",
+        "italic": true,
+        "breakAfter": true
+      },
+      {
+        "text": "Leurs yeux",
+        "type": "button",
+        "bold": true
+      },
+      {
+        "text": "émanaient une douleur",
+        "type": "blur2",
+        "bold": true
+      },
+      {
+        "text": "d'incalculables grandeurs,",
+        "type": "blur2",
+        "italic": true,
+        "breakAfter": true
+      },
+      {
+        "text": "mais il était tard,",
+        "type": "normal",
+        "bold": true
+      },
+      {
+        "text": "ça l'a toujours été,",
+        "type": "normal",
+        "italic": true,
+        "bold": true
+      }
+    ],
+    "phrase7": [
+      {
+        "text": "fais-moi oublier",
+        "type": "underline",
+        "bold": true
+      },
+      {
+        "text": "l'essence éphémère",
+        "type": "blur1",
+        "italic": true
+      },
+      {
+        "text": "de toutes choses",
+        "type": "button",
+        "bold": true
+      },
+      {
+        "text": "de toutes choses",
+        "type": "blur2",
+        "italic": true
+      }
+    ],
+    "phrase8": [
+      {
+        "text": "Soumets-moi",
+        "type": "underline",
+        "bold": true
+      },
+      {
+        "text": "au silence",
+        "type": "button",
+        "italic": true
+      },
+      {
+        "text": "qui mutile.",
+        "type": "blur2",
+        "bold": true
+      }
+    ],
+    "phrase9": [
+      {
+        "text": "Puis viendra",
+        "type": "normal"
+      },
+      {
+        "text": "la solitude",
+        "type": "underline",
+        "bold": true
+      },
+      {
+        "text": "et avec elle j'apprendrai",
+        "type": "normal",
+        "breakAfter": true
+      },
+      {
+        "text": "que non seulement",
+        "type": "normal"
+      },
+      {
+        "text": "les roses se fanent,",
+        "type": "blur1",
+        "italic": true
+      },
+      {
+        "text": "ce qui bat",
+        "type": "button",
+        "bold": true
+      },
+      {
+        "text": "en nous s'efface aussi.",
+        "type": "blur2",
+        "italic": true,
+        "bold": true
+      }
+    ],
+    "phrase10": [
+      {
+        "text": "Les amandiers fleurissent",
+        "type": "underline",
+        "bold": true
+      },
+      {
+        "text": "à la vue de",
+        "type": "normal"
+      },
+      {
+        "text": "désirs",
+        "type": "button",
+        "italic": true,
+        "bold": true
+      },
+      {
+        "text": "insatisfaits.",
+        "type": "blur2",
+        "italic": true
+      }
+    ],
+    "phrase11": [
+      {
+        "text": "Et sentir",
+        "type": "normal"
+      },
+      {
+        "text": "que l'excès",
+        "type": "underline",
+        "bold": true
+      },
+      {
+        "text": "était",
+        "type": "button",
+        "italic": true
+      },
+      {
+        "text": "bidirectionnel.",
+        "type": "blur2",
+        "bold": true
+      }
+    ],
+    "phrase12": [
+      {
+        "text": "Tu as expérimenté",
+        "type": "normal"
+      },
+      {
+        "text": "une intensité",
+        "type": "underline",
+        "bold": true
+      },
+      {
+        "text": "de longueurs absurdes,",
+        "type": "blur1",
+        "italic": true,
+        "breakAfter": true
+      },
+      {
+        "text": "façonnée",
+        "type": "normal"
+      },
+      {
+        "text": "à chacun et chacune",
+        "type": "button",
+        "bold": true
+      },
+      {
+        "text": "de tes abysses,",
+        "type": "blur2",
+        "italic": true,
+        "breakAfter": true
+      },
+      {
+        "text": "comme si la somme",
+        "type": "normal"
+      },
+      {
+        "text": "des chemins parcourus",
+        "type": "normal",
+        "italic": true
+      },
+      {
+        "text": "remplissait d'air",
+        "type": "normal"
+      },
+      {
+        "text": "l'espace",
+        "type": "blur1",
+        "bold": true
+      },
+      {
+        "text": "dans lequel plus tard",
+        "type": "normal",
+        "breakAfter": true
+      },
+      {
+        "text": "la liquidité de son fruit",
+        "type": "blur2",
+        "italic": true
+      },
+      {
+        "text": "se fondrait.",
+        "type": "blur2",
+        "bold": true
+      }
+    ],
+    "phrase13": [
+      {
+        "text": "Ce qui doit faire mal fera mal",
+        "type": "underline",
+        "bold": true,
+        "breakAfter": true
+      },
+      {
+        "text": "pour arracher de la peau",
+        "type": "normal"
+      },
+      {
+        "text": "ce à quoi",
+        "type": "normal",
+        "italic": true,
+        "breakAfter": true
+      },
+      {
+        "text": "fugacement",
+        "type": "button",
+        "bold": true
+      },
+      {
+        "text": "on appartient",
+        "type": "blur2",
+        "italic": true,
+        "breakAfter": true
+      },
+      {
+        "text": "et ce sera ressenti légèrement,",
+        "type": "normal"
+      },
+      {
+        "text": "mais récalcitrant,",
+        "type": "blur1",
+        "italic": true
+      },
+      {
+        "text": "une épingle perçante",
+        "type": "blur1",
+        "bold": true,
+        "breakAfter": true
+      },
+      {
+        "text": "fertilisant la peau",
+        "type": "normal"
+      },
+      {
+        "text": "afin qu'un autre",
+        "type": "button",
+        "bold": true
+      },
+      {
+        "text": "habite ce que nous avons perdu",
+        "type": "blur2",
+        "italic": true
+      },
+      {
+        "text": "dans hier.",
+        "type": "blur2",
+        "bold": true
+      }
+    ],
+    "phrase14": [
+      {
+        "text": "Quatre heures après un baiser",
+        "type": "underline",
+        "bold": true,
+        "breakAfter": true
+      },
+      {
+        "text": "j'ai réalisé que j'ai passé",
+        "type": "normal"
+      },
+      {
+        "text": "la moitié d'une vie à fuir",
+        "type": "normal",
+        "italic": true,
+        "breakAfter": true
+      },
+      {
+        "text": "avec des cigarettes",
+        "type": "button",
+        "bold": true
+      },
+      {
+        "text": "et du whisky",
+        "type": "button",
+        "bold": true
+      },
+      {
+        "text": "perforant mon poumon",
+        "type": "blur2",
+        "italic": true
+      },
+      {
+        "text": "et mes entrailles,",
+        "type": "blur2",
+        "breakAfter": true
+      },
+      {
+        "text": "mais aussi",
+        "type": "normal"
+      },
+      {
+        "text": "j'ai réalisé",
+        "type": "normal",
+        "italic": true
+      },
+      {
+        "text": "que plus tendres",
+        "type": "normal"
+      },
+      {
+        "text": "sont tes lèvres",
+        "type": "blur1",
+        "bold": true,
+        "breakAfter": true
+      },
+      {
+        "text": "qui sans violence",
+        "type": "normal"
+      },
+      {
+        "text": "transgressent mon cou",
+        "type": "blur1",
+        "italic": true
+      },
+      {
+        "text": "et m'invitent à rester.",
+        "type": "blur1",
+        "bold": true
+      }
+    ]
+  },
+  "UnderConstruction": {
+    "title": "En construction",
+    "message": "Cette page est en cours de développement. Nous vous remercions de votre patience."
+  }
+}
