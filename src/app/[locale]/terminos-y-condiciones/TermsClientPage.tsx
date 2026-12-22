@@ -1,26 +1,99 @@
 "use client";
+
 import { useT } from "@/app/i18n-provider";
+import styles from "./TermsPage.module.css";
+
+type LegalSection = {
+  id: string;
+  number: string;
+  title: string;
+  paragraphs: string[];
+  bullets?: string[];
+  compact?: boolean;
+};
 
 export default function TermsClientPage() {
   const t = useT("TermsPage");
+  const sections = t.raw<LegalSection[]>("sections") ?? [];
+  const contactEmail = t("contactEmail");
 
   return (
-    <div className="flex flex-col items-center justify-center min-h-[60vh] px-4">
-      <div className="w-full max-w-3xl">
-        <h1 className="text-3xl font-bold mb-8">{t("title")}</h1>
-        <section className="mb-8">
-          <h2 className="text-xl font-semibold mb-4">{t("section1Title")}</h2>
-          <p>{t("section1Text")}</p>
-        </section>
-        <section className="mb-8">
-          <h2 className="text-xl font-semibold mb-4">{t("section2Title")}</h2>
-          <p>{t("section2Text")}</p>
-        </section>
-        <section className="mb-8">
-          <h2 className="text-xl font-semibold mb-4">{t("section3Title")}</h2>
-          <p>{t("section3Text")}</p>
-        </section>
-      </div>
+    <div className={styles.page}>
+      <article className={styles.document}>
+        <header className={styles.header}>
+          <span className={styles.kicker}>{t("kicker")}</span>
+          <h1 className={styles.title}>
+            {t("title")} <span className={styles.titleEm}>{t("titleEm")}</span>
+          </h1>
+          <p className={styles.intro}>{t("intro")}</p>
+          <div className={styles.meta}>
+            <span className={styles.updated}>
+              {t("updatedLabel")}: {t("updated")}
+            </span>
+            <a className={styles.metaMail} href={`mailto:${contactEmail}`}>
+              {contactEmail}
+            </a>
+          </div>
+        </header>
+
+        <nav className={styles.toc} aria-label={t("tocLabel")}>
+          <span className={styles.tocLabel}>{t("tocLabel")}</span>
+          <ol className={styles.tocList}>
+            {sections.map((section) => (
+              <li key={section.id}>
+                <a href={`#${section.id}`} className={styles.tocLink}>
+                  <span className={styles.tocNum}>{section.number}</span>
+                  <span>{section.title}</span>
+                </a>
+              </li>
+            ))}
+          </ol>
+        </nav>
+
+        <div className={styles.sections}>
+          {sections.map((section) => (
+            <section
+              key={section.id}
+              id={section.id}
+              className={`${styles.section} ${section.compact ? styles.compact : ""}`}
+              aria-labelledby={`terms-${section.id}`}
+            >
+              <div className={styles.sectionHead}>
+                <span className={styles.sectionNum} aria-hidden="true">
+                  {section.number}
+                </span>
+                <h2 id={`terms-${section.id}`} className={styles.sectionTitle}>
+                  {section.title}
+                </h2>
+              </div>
+              <div className={styles.sectionBody}>
+                {section.paragraphs.map((paragraph, index) => (
+                  <p key={index} className={styles.para}>
+                    {paragraph}
+                  </p>
+                ))}
+                {section.bullets && section.bullets.length > 0 && (
+                  <ul className={styles.list}>
+                    {section.bullets.map((bullet, index) => (
+                      <li key={index}>{bullet}</li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+            </section>
+          ))}
+        </div>
+
+        <aside className={styles.contact} aria-labelledby="terms-contact-title">
+          <h2 id="terms-contact-title" className={styles.contactTitle}>
+            {t("contactTitle")}
+          </h2>
+          <p className={styles.contactText}>{t("contactText")}</p>
+          <a className={styles.contactMail} href={`mailto:${contactEmail}`}>
+            {contactEmail} <span aria-hidden="true">↗</span>
+          </a>
+        </aside>
+      </article>
     </div>
   );
 }

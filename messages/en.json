@@ -291,15 +291,111 @@
     "email": "Email"
   },
   "TermsPage": {
-    "metadataTitle": "Terms and conditions - Xscriptor",
-    "metadataDescription": "Terms and conditions of use of the website xscriptor.com",
-    "title": "Terms, Conditions and Cookie Policy",
-    "section1Title": "1. Terms and Conditions of Use",
-    "section1Text": "By accessing and using this website, you agree to comply with these terms and conditions of use. If you do not agree with any part of these terms, we recommend that you do not use the site. The content of this website is for your general information and personal use only. It is subject to change without notice. The use of any information or materials on this website is entirely at your own risk, and we shall not be liable. It is not permitted to use this website for illegal or prohibited purposes. Links to other websites are provided for your convenience only, and do not imply endorsement of the content of those sites.",
-    "section2Title": "2. Privacy Policy",
-    "section2Text": "Your privacy is important to us. This policy describes how we collect, use and protect your personal information. We collect information that you voluntarily provide when registering for our services, such as your name and email address. We use this information to improve our services and communicate with you. We do not share your personal information with third parties, except when necessary to comply with the law. We implement security measures to protect your information against unauthorized access. You reserve the right to access, correct or delete your personal data at any time by contacting us.",
-    "section3Title": "3. Cookie Policy",
-    "section3Text": "This website uses cookies to improve your browsing experience. Cookies are small text files that are stored on your device. We use essential cookies for the basic operation of the site and analytical cookies to understand how visitors interact with the site. You can control and manage cookies through your browser settings. By continuing to use this website, you accept the use of cookies in accordance with this policy. If you wish to obtain more information on how to manage cookies, please consult your browser help."
+    "metadataDescription": "Legal information from Xscriptor in a friendly tone: terms of use, privacy, cookies, content and copyright, AI assistance and accessibility.",
+    "kicker": "XSCRIPTOR / WRITER — LEGAL INFORMATION",
+    "title": "Terms, privacy,",
+    "titleEm": "cookies & content",
+    "intro": "Hi! I'm X. Here you can read calmly how this writing site works, what data it uses (very little) and how its texts, works and content may be used.",
+    "updatedLabel": "Last updated",
+    "updated": "December 22, 2026",
+    "tocLabel": "Contents",
+    "sections": [
+      {
+        "id": "terms",
+        "number": "01",
+        "title": "Terms of use",
+        "paragraphs": [
+          "This site is my personal portfolio and a place to share projects, notes and resources. By visiting and browsing it you accept these terms as written; if something doesn't sit right with you, you're free to simply not use it.",
+          "You can read, explore and link to the content freely. I only ask that you use it respectfully and lawfully: without trying to damage the site, overload it or access areas that aren't meant for you.",
+          "Content may change whenever needed: sections, links and texts can be added, removed or reorganised. Changes apply from the moment they are published.",
+          "Links to other websites and repositories are references for further reading. I don't control those sites and can't answer for their content, policies or availability. Nor can I promise this site will always be online; there may be maintenance breaks or reasons beyond my control."
+        ],
+        "bullets": [
+          "Please use the site respectfully and avoid unlawful activities or harm to others.",
+          "Avoid harmful code, abusive automation or attempts to break security.",
+          "Respect copyright and the licences of each project."
+        ]
+      },
+      {
+        "id": "privacy",
+        "number": "02",
+        "title": "Privacy",
+        "paragraphs": [
+          "This site doesn't collect personal data from visitors. There are no forms, accounts, newsletters, analytics or advertising, so there's no data to store, sell or share.",
+          "No profiles are built and no automated decisions are made about you. The site isn't aimed at minors.",
+          "The site is static, so I don't run a database or application server. The hosting provider (Hostinger) may keep technical access logs — IP address, date and time, browser and requested page, for example — for security and service operation. I don't use them to identify you or cross-reference them with other information.",
+          "To make your visit more comfortable, your browser stores a few technical preferences locally: the theme (light or dark), view mode (classic or simple) and a session flag so the loading screen isn't repeated. That information stays on your device, isn't sent to my servers, and you can clear it from your browser whenever you like.",
+          "If you have any questions about privacy or want to exercise your rights, email me at x@xscriptor.com and we'll sort it out calmly."
+        ],
+        "bullets": [
+          "theme: remembers whether you prefer light or dark theme.",
+          "devxscriptor-view-mode: remembers whether you prefer classic or simple mode.",
+          "splashShown: avoids showing the loading screen more than once per session."
+        ]
+      },
+      {
+        "id": "cookies",
+        "number": "03",
+        "title": "Cookies",
+        "paragraphs": [
+          "This site uses no cookies: none of our own, none from third parties, whether technical, analytical or advertising. That's why you won't see a banner asking for permission.",
+          "There are no trackers or social media pixels either.",
+          "The technical local storage mentioned in the privacy section (theme, view mode and session state) is only there to remember your interface preferences. It isn't a cookie and isn't used to identify, track or profile you.",
+          "If I ever add cookies or equivalent technologies, I'll tell you on this page and ask for your consent where needed."
+        ],
+        "bullets": [
+          "You can block or clear local storage in your browser settings; the site will keep working normally."
+        ]
+      },
+      {
+        "id": "content",
+        "number": "04",
+        "title": "Content, intellectual property and books",
+        "paragraphs": [
+          "The texts, poems, articles, stories, books and other content published on this site belong to Xscriptor unless expressly stated otherwise. You can read them, share them by linking to their original page and quote them briefly with attribution; if you'd like to reproduce something more extensively, email me and we'll talk.",
+          "Cover images, illustrations, typefaces and other materials may include third-party work or resources under their own licence; in that case, rights belong to their respective authors and owners. If you notice a use that should be corrected, email me and I'll look into it.",
+          "References to books, publishers, platforms or purchase links are indicative only. Orders, payments, shipping and returns for published works follow the terms of the relevant shop or publisher.",
+          "Content is shared as it is, with care, to read and enjoy. If something has a typo or changes over time, I'll keep polishing it; and if you spot something that could be improved, let me know."
+        ]
+      },
+      {
+        "id": "ai",
+        "number": "05",
+        "title": "AI assistance",
+        "compact": true,
+        "paragraphs": [
+          "Some parts of this web project's code may have been generated or reviewed with AI assistance. Review and maintenance are handled by Xscriptor."
+        ]
+      },
+      {
+        "id": "accessibility",
+        "number": "06",
+        "title": "Accessibility and usability",
+        "paragraphs": [
+          "I try to keep this site clear, legible and easy to use: semantic structure, keyboard navigation, visible focus, careful contrast, responsive layout, readable typography and respect for reduced-motion preferences. Simple mode also offers a lightweight version, without animations or a 3D scene, so you can read calmly.",
+          "This is a personal, informational project: I don't sell products or services and don't provide essential services. Even so, I treat accessibility as good practice and follow WCAG 2.2 AA guidelines as far as reasonable.",
+          "If you find an accessibility barrier or anything awkward to use, tell me at x@xscriptor.com. I'll review it calmly and try to improve it."
+        ],
+        "bullets": [
+          "No pop-ups, ads or banners interrupting your reading.",
+          "Light and dark themes, and a simple mode with no animations.",
+          "A skip-to-content link and alternative text where appropriate."
+        ]
+      },
+      {
+        "id": "law",
+        "number": "07",
+        "title": "Questions & contact",
+        "paragraphs": [
+          "If you have any questions about this text, privacy, cookies, licences or accessibility, email me at x@xscriptor.com and I'll reply as soon as I can.",
+          "Nothing else needed: reading calmly and sharing respectfully is enough. Thanks for stopping by."
+        ]
+      }
+    ],
+    "contactTitle": "Contact",
+    "contactText": "For legal, privacy, copyright or accessibility questions:",
+    "contactEmail": "x@xscriptor.com",
+    "metadataTitle": "Terms, privacy, cookies & accessibility - Xscriptor"
   },
   "HomePhrases": {
     "phrase1": [

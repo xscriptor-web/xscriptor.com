@@ -291,15 +291,111 @@
     "email": "Email"
   },
   "TermsPage": {
-    "metadataTitle": "Conditions générales - Xscriptor",
-    "metadataDescription": "Conditions générales d'utilisation du site web xscriptor.com",
-    "title": "Conditions générales et politique de cookies",
-    "section1Title": "1. Conditions générales d'utilisation",
-    "section1Text": "En accédant et en utilisant ce site web, vous acceptez de vous conformer à ces conditions générales d'utilisation. Si vous n'acceptez pas une partie de ces conditions, nous vous recommandons de ne pas utiliser le site. Le contenu de ce site web est fourni à titre d'information générale et d'usage personnel uniquement. Il est susceptible d'être modifié sans préavis. L'utilisation de toute information ou matériel sur ce site web est entièrement à vos propres risques, et nous déclinons toute responsabilité. Il n'est pas permis d'utiliser ce site web à des fins illégales ou interdites. Les liens vers d'autres sites web sont fournis pour votre commodité uniquement et n'impliquent pas l'approbation du contenu de ces sites.",
-    "section2Title": "2. Politique de confidentialité",
-    "section2Text": "Votre vie privée est importante pour nous. Cette politique décrit comment nous collectons, utilisons et protégeons vos informations personnelles. Nous collectons les informations que vous fournissez volontairement lors de votre inscription à nos services, telles que votre nom et votre adresse email. Nous utilisons ces informations pour améliorer nos services et communiquer avec vous. Nous ne partageons pas vos informations personnelles avec des tiers, sauf lorsque cela est nécessaire pour se conformer à la loi. Nous mettons en œuvre des mesures de sécurité pour protéger vos informations contre tout accès non autorisé. Vous vous réservez le droit d'accéder, de corriger ou de supprimer vos données personnelles à tout moment en nous contactant.",
-    "section3Title": "3. Politique de cookies",
-    "section3Text": "Ce site web utilise des cookies pour améliorer votre expérience de navigation. Les cookies sont de petits fichiers texte qui sont stockés sur votre appareil. Nous utilisons des cookies essentiels pour le fonctionnement de base du site et des cookies analytiques pour comprendre comment les visiteurs interagissent avec le site. Vous pouvez contrôler et gérer les cookies via les paramètres de votre navigateur. En continuant à utiliser ce site web, vous acceptez l'utilisation de cookies conformément à cette politique. Si vous souhaitez obtenir plus d'informations sur la gestion des cookies, veuillez consulter l'aide de votre navigateur."
+    "metadataDescription": "Informations légales de Xscriptor sur un ton convivial : conditions d'utilisation, confidentialité, cookies, contenus et droits d'auteur, assistance IA et accessibilité.",
+    "kicker": "XSCRIPTOR / ÉCRIVAIN — INFORMATIONS LÉGALES",
+    "title": "Conditions, confidentialité,",
+    "titleEm": "cookies et contenus",
+    "intro": "Salut ! Je suis X. Ici, vous pouvez lire tranquillement comment fonctionne ce site d'écriture, quelles données il utilise (très peu) et comment utiliser ses textes, œuvres et contenus.",
+    "updatedLabel": "Dernière mise à jour",
+    "updated": "22 décembre 2026",
+    "tocLabel": "Sommaire",
+    "sections": [
+      {
+        "id": "terms",
+        "number": "01",
+        "title": "Conditions d'utilisation",
+        "paragraphs": [
+          "Ce site est mon portfolio personnel et un espace pour partager projets, notes et ressources. En le visitant et en naviguant, vous acceptez ces conditions telles qu'elles sont écrites ; si quelque chose ne vous convient pas, vous pouvez simplement ne pas l'utiliser.",
+          "Vous pouvez lire, explorer et partager les contenus librement. Je vous demande simplement de les utiliser avec respect et de manière licite : sans chercher à endommager le site, à le surcharger ou à accéder à des zones qui ne vous sont pas destinées.",
+          "Le contenu peut évoluer quand c'est nécessaire : des sections, liens et textes peuvent être ajoutés, retirés ou réorganisés. Les changements s'appliquent dès leur publication.",
+          "Les liens vers d'autres sites et dépôts sont des références pour aller plus loin. Je ne contrôle pas ces sites et ne peux pas répondre de leur contenu, de leurs politiques ou de leur disponibilité. Je ne peux pas promettre non plus que ce site soit toujours disponible ; il peut y avoir des pauses pour maintenance ou des raisons indépendantes de ma volonté."
+        ],
+        "bullets": [
+          "Merci d'utiliser le site avec respect et sans activités illicites ni nuisibles pour autrui.",
+          "Évitez d'introduire du code malveillant, des automatisations abusives ou de tenter de briser la sécurité.",
+          "Respectez les droits d'auteur et les licences de chaque projet."
+        ]
+      },
+      {
+        "id": "privacy",
+        "number": "02",
+        "title": "Confidentialité",
+        "paragraphs": [
+          "Ce site ne collecte pas de données personnelles des visiteurs. Il n'y a ni formulaires, ni comptes, ni newsletters, ni outils d'analyse, ni publicité : il n'y a donc aucune donnée à conserver, vendre ou partager.",
+          "Aucun profil n'est créé et aucune décision automatisée n'est prise à votre sujet. Le site ne s'adresse pas aux mineurs.",
+          "Comme le site est statique, je n'ai ni base de données ni serveur applicatif propre. L'hébergeur (Hostinger) peut produire des journaux techniques d'accès — par exemple adresse IP, date et heure, navigateur et page demandée — pour la sécurité et le bon fonctionnement du service. Je ne les utilise pas pour vous identifier et ne les recoupe pas avec d'autres informations.",
+          "Pour rendre votre visite plus agréable, votre navigateur enregistre localement quelques préférences techniques : le thème (clair ou sombre), le mode d'affichage (classique ou simple) et un indicateur de session pour ne pas répéter l'écran de chargement. Ces informations restent sur votre appareil, ne sont pas envoyées à mes serveurs et peuvent être supprimées à tout moment depuis votre navigateur.",
+          "Pour toute question sur la confidentialité ou pour exercer vos droits, écrivez-moi à x@xscriptor.com et nous verrons cela tranquillement."
+        ],
+        "bullets": [
+          "theme : mémorise si vous préférez le thème clair ou sombre.",
+          "devxscriptor-view-mode : mémorise si vous préférez le mode classique ou simple.",
+          "splashShown : évite d'afficher l'écran de chargement plus d'une fois par session."
+        ]
+      },
+      {
+        "id": "cookies",
+        "number": "03",
+        "title": "Cookies",
+        "paragraphs": [
+          "Ce site n'utilise pas de cookies : ni les siens, ni ceux de tiers, qu'ils soient techniques, analytiques ou publicitaires. C'est pourquoi vous ne verrez pas de bandeau demandant votre autorisation.",
+          "Il n'y a pas non plus de traceurs ni de pixels de réseaux sociaux.",
+          "Le stockage local technique évoqué dans la section confidentialité (thème, mode d'affichage et état de session) sert uniquement à mémoriser vos préférences d'interface. Ce n'est pas un cookie et il n'est pas utilisé pour vous identifier, vous suivre ou établir un profil.",
+          "Si un jour j'ajoute des cookies ou des technologies équivalentes, je vous le dirai sur cette page et demanderai votre consentement lorsque cela est nécessaire."
+        ],
+        "bullets": [
+          "Vous pouvez bloquer ou supprimer le stockage local depuis les paramètres de votre navigateur ; le site continuera de fonctionner normalement."
+        ]
+      },
+      {
+        "id": "content",
+        "number": "04",
+        "title": "Contenus, propriété intellectuelle et livres",
+        "paragraphs": [
+          "Les textes, poèmes, articles, récits, livres et autres contenus publiés sur ce site appartiennent à Xscriptor sauf indication expresse contraire. Vous pouvez les lire, les partager en renvoyant vers leur page d'origine et les citer brièvement avec attribution ; si vous souhaitez reproduire quelque chose de plus large, écrivez-moi et nous en parlerons.",
+          "Les images de couverture, illustrations, polices et autres éléments peuvent inclure des œuvres de tiers ou des ressources sous licence propre ; dans ce cas, les droits appartiennent à leurs auteurs et propriétaires respectifs. Si vous constatez un usage à corriger, écrivez-moi et je vérifierai.",
+          "Les références à des livres, éditeurs, plateformes ou liens d'achat sont indicatives. Les commandes, paiements, expéditions et retours des œuvres publiées sont régis par les conditions de la boutique ou de l'éditeur concerné.",
+          "Les contenus sont partagés tels quels, avec soin, pour lire et se faire plaisir. Si quelque chose comporte une coquille ou évolue, je continuerai à l'affiner ; et si vous voyez quelque chose à améliorer, dites-le-moi."
+        ]
+      },
+      {
+        "id": "ai",
+        "number": "05",
+        "title": "Assistance IA",
+        "compact": true,
+        "paragraphs": [
+          "Certaines parties du code de ce projet web peuvent avoir été générées ou revues avec l'assistance d'une intelligence artificielle. La révision et la maintenance sont assurées par Xscriptor."
+        ]
+      },
+      {
+        "id": "accessibility",
+        "number": "06",
+        "title": "Accessibilité et utilisabilité",
+        "paragraphs": [
+          "Je m'efforce de garder ce site clair, lisible et facile à utiliser : structure sémantique, navigation au clavier, focus visible, contraste soigné, mise en page adaptative, typographie lisible et respect de la préférence de mouvement réduit. Le mode simple propose aussi une version légère, sans animations ni scène 3D, pour lire tranquillement.",
+          "Ce site est un projet personnel et informatif : je ne vends ni produits ni services et ne fournis pas de services essentiels. Je considère néanmoins l'accessibilité comme une bonne pratique et je suis les recommandations WCAG 2.2 AA dans la mesure raisonnable.",
+          "Si vous rencontrez une barrière d'accessibilité ou quelque chose d'inconfortable à utiliser, dites-le-moi à x@xscriptor.com. Je l'examinerai avec attention et essaierai de l'améliorer."
+        ],
+        "bullets": [
+          "Aucune fenêtre surgissante, publicité ou bandeau n'interrompt la lecture.",
+          "Thèmes clair et sombre, et un mode simple sans animations.",
+          "Lien pour aller au contenu principal et textes alternatifs là où il convient."
+        ]
+      },
+      {
+        "id": "law",
+        "number": "07",
+        "title": "Questions et contact",
+        "paragraphs": [
+          "Pour toute question sur ce texte, la confidentialité, les cookies, les licences ou l'accessibilité, écrivez-moi à x@xscriptor.com et je vous répondrai dès que possible.",
+          "Rien de plus : lire tranquillement et partager avec respect suffit. Merci de votre passage."
+        ]
+      }
+    ],
+    "contactTitle": "Contact",
+    "contactText": "Pour toute question légale, de confidentialité, de droits d'auteur ou d'accessibilité :",
+    "contactEmail": "x@xscriptor.com",
+    "metadataTitle": "Conditions, confidentialité, cookies et accessibilité - Xscriptor"
   },
   "HomePhrases": {
     "phrase1": [
